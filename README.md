@@ -127,9 +127,9 @@ bash run_all.sh                              # все замеры, таблиц
 
 Графики:
 
-![Ускорение](report/speedup.png)
+![Ускорение](lab1/report/speedup.png)
 
-![Структура времени](report/breakdown.png)
+![Структура времени](lab1/report/breakdown.png)
 
 ## 7. Анализ результатов
 
